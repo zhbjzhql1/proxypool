@@ -20,3 +20,5 @@ https://rvorch.treze.cc/clash/proxies
 https://timell.pages.dev/clash/proxies
 https://sub.sharecentre.online/sub&flag=clash
 https://sub.pmsub.me/clash.yaml
+
+http://mp9f95qlr5w6g9:y1elpx1zic9qvx@p.proxik.cloud:8080
